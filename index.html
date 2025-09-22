@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <script src="./script.js"></script>
+<style>
+    body{
+        background-image: url(https://media.istockphoto.com/id/1419844586/vector/stem-blue-horizontal-frame-vector-education-bright-illustration.jpg?s=612x612&w=0&k=20&c=-A1eYLYulujNsiM26lkVy7qMT_Hp82N5EtKHSFRmigk=);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    .btn{
+        width: 48px;
+        border: 3px;
+        height: 40px;
+        margin-bottom: 5px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px gray;
+
+       }
+       input{
+        margin-bottom: 10px;
+        height: 30px;
+        width: 200px;
+        border:2px;
+        border-radius: 5px;
+       }
+    .container{
+        border: 10px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px white;
+        width: 300px;
+        height: 400px;                              
+        margin: 100px auto;
+        line-height: 2;
+        margin-top: 50px;
+        background: transparent;
+        border:4px double ;
+        border-radius: 5px rgba(0, 0, 255, 0.871);
+    }
+    button{
+        color: white ;
+        font-weight: bold;
+        background: transparent;
+        border: 3px double;
+        border-radius: 8px rgba(0, 0, 255, 0.74);
+    }
+    button:hover{
+        background-color: rgba(30, 255, 68, 0.819);
+    }
+    .cal{
+     width: 300px;
+
+    }
+</style>
+</head>
+<body >
+    <div class="container" style="text-align: center;" >
+    <h1 style="color: white; text-shadow: 0 2px 8px gray;">Calculator</h1>
+    <div class="cal">
+        <input id="result" style="text-align: right;" type="text" placeholder="0"><br>
+
+        <button id="seven" onclick="displaynumber(7)" class="btn">7</button>
+        <button id="eight" onclick="displaynumber(8)" class="btn">8</button>
+        <button id="nine" onclick="displaynumber(9)" class="btn">9</button>
+        <button id="mul" onclick="displaynumber('*')" class="btn">&#215;</button>
+        <br>
+            <button id="four" onclick="displaynumber(4)" class="btn">4</button>
+            <button id="five" onclick="displaynumber(5)" class="btn">5</button>
+            <button id="six" onclick="displaynumber(6)" class="btn">6</button>
+            <button id="subs" onclick="displaynumber('-')" class="btn">-</button>
+        <br>
+        
+            <button id="one" onclick="displaynumber(1)" class="btn">1</button>
+            <button id="two" onclick="displaynumber(2)" class="btn">2</button>
+            <button id="three" onclick="displaynumber(3)" class="btn">3</button>
+            <button id="add" onclick="displaynumber('+')" class="btn">+</button>
+        <br>
+            <button id="zerozero" onclick="displaynumber('00')" class="btn">00</button>
+            <button id="zero" onclick="displaynumber(0)" class="btn">0</button>
+            <button id="dot" class="btn">.</button>
+            <button id="divide" class="btn">&#247;</button>
+        <br>
+            <button id="AC" onclick="clearBox()" class="btn">AC</button>
+            <button id="del" onclick="delnum()" class="btn">&#9003;</button>
+            <button id=" equal" onclick="evaluateExp()" class="btn "  style="width: 95px;"  >=</button>
+        </div>
+    </div>
+
+    
+</body>
+</html>
